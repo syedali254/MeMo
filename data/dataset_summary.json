@@ -1,0 +1,13 @@
+{
+  "stage3_verified": 379,
+  "stage4_entity_surfacing": 166,
+  "stage5_crossdoc": 157,
+  "abstentions": 35,
+  "full_train": 1091,
+  "full_val": 58,
+  "no_xdoc_train": 828,
+  "no_xdoc_val": 46,
+  "with_distractors_train": 1208,
+  "with_distractors_val": 69,
+  "hf_dataset_repo": "Muhammadali-254/memo-lite-nimbusforge-qa"
+}

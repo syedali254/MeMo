@@ -1,0 +1,380 @@
+{
+  "experiment": "fullft_0.5b",
+  "spec": {
+    "base_model": "unsloth/Qwen2.5-0.5B-Instruct",
+    "train_file": "reflection_qa_train.jsonl",
+    "val_file": "reflection_qa_val.jsonl",
+    "hf_repo": "Muhammadali-254/memo-lite-qwen2.5-0.5b-fullft",
+    "mode": "full_ft",
+    "epochs": 6,
+    "lr": 5e-05,
+    "batch_size": 4,
+    "grad_accum": 4
+  },
+  "elapsed_minutes": 20.63,
+  "final_train_loss": 0.3913,
+  "log_history": [
+    {
+      "loss": 2.458746910095215,
+      "grad_norm": 20.255605697631836,
+      "learning_rate": 1.8e-05,
+      "epoch": 0.14652014652014653,
+      "step": 10
+    },
+    {
+      "loss": 1.7223827362060546,
+      "grad_norm": 16.299760818481445,
+      "learning_rate": 3.8e-05,
+      "epoch": 0.29304029304029305,
+      "step": 20
+    },
+    {
+      "loss": 1.5796330451965332,
+      "grad_norm": 12.442647933959961,
+      "learning_rate": 4.9986956541218844e-05,
+      "epoch": 0.43956043956043955,
+      "step": 30
+    },
+    {
+      "loss": 1.3807997703552246,
+      "grad_norm": 14.652948379516602,
+      "learning_rate": 4.9840373893686666e-05,
+      "epoch": 0.5860805860805861,
+      "step": 40
+    },
+    {
+      "loss": 1.2781074523925782,
+      "grad_norm": 15.247859001159668,
+      "learning_rate": 4.953186300128482e-05,
+      "epoch": 0.7326007326007326,
+      "step": 50
+    },
+    {
+      "loss": 1.1749334335327148,
+      "grad_norm": 11.819107055664062,
+      "learning_rate": 4.9063434970107913e-05,
+      "epoch": 0.8791208791208791,
+      "step": 60
+    },
+    {
+      "eval_loss": 1.09377920627594,
+      "eval_runtime": 10.2395,
+      "eval_samples_per_second": 5.664,
+      "eval_steps_per_second": 1.465,
+      "epoch": 1.0,
+      "step": 69
+    },
+    {
+      "loss": 0.8959026336669922,
+      "grad_norm": 8.8346529006958,
+      "learning_rate": 4.843814336646943e-05,
+      "epoch": 1.0146520146520146,
+      "step": 70
+    },
+    {
+      "loss": 0.5521366596221924,
+      "grad_norm": 9.270519256591797,
+      "learning_rate": 4.7660064311459276e-05,
+      "epoch": 1.1611721611721613,
+      "step": 80
+    },
+    {
+      "loss": 0.4992009162902832,
+      "grad_norm": 11.965097427368164,
+      "learning_rate": 4.6734269909719944e-05,
+      "epoch": 1.3076923076923077,
+      "step": 90
+    },
+    {
+      "loss": 0.49389190673828126,
+      "grad_norm": 10.167909622192383,
+      "learning_rate": 4.5666795185652655e-05,
+      "epoch": 1.4542124542124542,
+      "step": 100
+    },
+    {
+      "loss": 0.4481805801391602,
+      "grad_norm": 8.00316047668457,
+      "learning_rate": 4.4464598742588055e-05,
+      "epoch": 1.6007326007326008,
+      "step": 110
+    },
+    {
+      "loss": 0.5260431289672851,
+      "grad_norm": 8.138850212097168,
+      "learning_rate": 4.3135517401374606e-05,
+      "epoch": 1.7472527472527473,
+      "step": 120
+    },
+    {
+      "loss": 0.42122998237609866,
+      "grad_norm": 9.924209594726562,
+      "learning_rate": 4.168821511408457e-05,
+      "epoch": 1.8937728937728937,
+      "step": 130
+    },
+    {
+      "eval_loss": 0.8759899139404297,
+      "eval_runtime": 2.8173,
+      "eval_samples_per_second": 20.587,
+      "eval_steps_per_second": 5.324,
+      "epoch": 2.0,
+      "step": 138
+    },
+    {
+      "loss": 0.38599984645843505,
+      "grad_norm": 7.177093029022217,
+      "learning_rate": 4.0132126485856336e-05,
+      "epoch": 2.029304029304029,
+      "step": 140
+    },
+    {
+      "loss": 0.2336162805557251,
+      "grad_norm": 4.8685760498046875,
+      "learning_rate": 3.84773952730403e-05,
+      "epoch": 2.1758241758241756,
+      "step": 150
+    },
+    {
+      "loss": 0.2070345401763916,
+      "grad_norm": 5.796189308166504,
+      "learning_rate": 3.67348082585637e-05,
+      "epoch": 2.3223443223443225,
+      "step": 160
+    },
+    {
+      "loss": 0.2246924877166748,
+      "grad_norm": 6.878995895385742,
+      "learning_rate": 3.491572493556438e-05,
+      "epoch": 2.468864468864469,
+      "step": 170
+    },
+    {
+      "loss": 0.20686464309692382,
+      "grad_norm": 6.835512638092041,
+      "learning_rate": 3.303200345766858e-05,
+      "epoch": 2.6153846153846154,
+      "step": 180
+    },
+    {
+      "loss": 0.20028550624847413,
+      "grad_norm": 5.665346622467041,
+      "learning_rate": 3.109592333862455e-05,
+      "epoch": 2.761904761904762,
+      "step": 190
+    },
+    {
+      "loss": 0.25140533447265623,
+      "grad_norm": 5.200418949127197,
+      "learning_rate": 2.9120105405193836e-05,
+      "epoch": 2.9084249084249083,
+      "step": 200
+    },
+    {
+      "eval_loss": 0.8411182165145874,
+      "eval_runtime": 2.9576,
+      "eval_samples_per_second": 19.611,
+      "eval_steps_per_second": 5.072,
+      "epoch": 3.0,
+      "step": 207
+    },
+    {
+      "loss": 0.19465237855911255,
+      "grad_norm": 4.030328750610352,
+      "learning_rate": 2.711742952510754e-05,
+      "epoch": 3.043956043956044,
+      "step": 210
+    },
+    {
+      "loss": 0.08934773206710815,
+      "grad_norm": 3.064166784286499,
+      "learning_rate": 2.5100950646398796e-05,
+      "epoch": 3.1904761904761907,
+      "step": 220
+    },
+    {
+      "loss": 0.08842688798904419,
+      "grad_norm": 3.513331413269043,
+      "learning_rate": 2.3083813695429963e-05,
+      "epoch": 3.336996336996337,
+      "step": 230
+    },
+    {
+      "loss": 0.09252400398254394,
+      "grad_norm": 4.342974662780762,
+      "learning_rate": 2.1079167888373454e-05,
+      "epoch": 3.4835164835164836,
+      "step": 240
+    },
+    {
+      "loss": 0.07774205207824707,
+      "grad_norm": 5.399968147277832,
+      "learning_rate": 1.91000810147284e-05,
+      "epoch": 3.63003663003663,
+      "step": 250
+    },
+    {
+      "loss": 0.09506001472473144,
+      "grad_norm": 4.799402236938477,
+      "learning_rate": 1.715945425163753e-05,
+      "epoch": 3.7765567765567765,
+      "step": 260
+    },
+    {
+      "loss": 0.09243844151496887,
+      "grad_norm": 3.456775426864624,
+      "learning_rate": 1.5269938064308766e-05,
+      "epoch": 3.9230769230769234,
+      "step": 270
+    },
+    {
+      "eval_loss": 0.8580178618431091,
+      "eval_runtime": 2.8126,
+      "eval_samples_per_second": 20.622,
+      "eval_steps_per_second": 5.333,
+      "epoch": 4.0,
+      "step": 276
+    },
+    {
+      "loss": 0.0557483971118927,
+      "grad_norm": 2.3540260791778564,
+      "learning_rate": 1.3443849740765907e-05,
+      "epoch": 4.058608058608058,
+      "step": 280
+    },
+    {
+      "loss": 0.03357174396514893,
+      "grad_norm": 1.0019235610961914,
+      "learning_rate": 1.1693093098498723e-05,
+      "epoch": 4.205128205128205,
+      "step": 290
+    },
+    {
+      "loss": 0.039173126220703125,
+      "grad_norm": 3.0771591663360596,
+      "learning_rate": 1.0029080886425169e-05,
+      "epoch": 4.351648351648351,
+      "step": 300
+    },
+    {
+      "loss": 0.04064629375934601,
+      "grad_norm": 3.3297853469848633,
+      "learning_rate": 8.462660388007845e-06,
+      "epoch": 4.498168498168498,
+      "step": 310
+    },
+    {
+      "loss": 0.030749160051345825,
+      "grad_norm": 1.9402755498886108,
+      "learning_rate": 7.004042710499917e-06,
+      "epoch": 4.644688644688645,
+      "step": 320
+    },
+    {
+      "loss": 0.034744364023208615,
+      "grad_norm": 0.8429360389709473,
+      "learning_rate": 5.662736221265974e-06,
+      "epoch": 4.791208791208791,
+      "step": 330
+    },
+    {
+      "loss": 0.028397586941719056,
+      "grad_norm": 4.063351631164551,
+      "learning_rate": 4.447484565090226e-06,
+      "epoch": 4.937728937728938,
+      "step": 340
+    },
+    {
+      "eval_loss": 0.9009924530982971,
+      "eval_runtime": 2.8119,
+      "eval_samples_per_second": 20.627,
+      "eval_steps_per_second": 5.335,
+      "epoch": 5.0,
+      "step": 345
+    },
+    {
+      "loss": 0.018102745711803436,
+      "grad_norm": 1.9268330335617065,
+      "learning_rate": 3.3662096665218775e-06,
+      "epoch": 5.073260073260073,
+      "step": 350
+    },
+    {
+      "loss": 0.007990764826536179,
+      "grad_norm": 0.6576977372169495,
+      "learning_rate": 2.4259600888110715e-06,
+      "epoch": 5.21978021978022,
+      "step": 360
+    },
+    {
+      "loss": 0.005749483034014702,
+      "grad_norm": 0.3444637060165405,
+      "learning_rate": 1.6328650860708783e-06,
+      "epoch": 5.366300366300366,
+      "step": 370
+    },
+    {
+      "loss": 0.005378703773021698,
+      "grad_norm": 0.34065571427345276,
+      "learning_rate": 9.920946481878495e-07,
+      "epoch": 5.512820512820513,
+      "step": 380
+    },
+    {
+      "loss": 0.010124330967664718,
+      "grad_norm": 1.0412969589233398,
+      "learning_rate": 5.078257989384799e-07,
+      "epoch": 5.65934065934066,
+      "step": 390
+    },
+    {
+      "loss": 0.008141597360372543,
+      "grad_norm": 0.5401049852371216,
+      "learning_rate": 1.8321536700576236e-07,
+      "epoch": 5.805860805860806,
+      "step": 400
+    },
+    {
+      "loss": 0.006435516476631165,
+      "grad_norm": 0.9774422645568848,
+      "learning_rate": 2.037940739491595e-08,
+      "epoch": 5.9523809523809526,
+      "step": 410
+    },
+    {
+      "eval_loss": 0.9275180101394653,
+      "eval_runtime": 2.8195,
+      "eval_samples_per_second": 20.571,
+      "eval_steps_per_second": 5.32,
+      "epoch": 6.0,
+      "step": 414
+    },
+    {
+      "train_runtime": 1183.9659,
+      "train_samples_per_second": 5.529,
+      "train_steps_per_second": 0.35,
+      "total_flos": 2159822052410880.0,
+      "train_loss": 0.3912522158527,
+      "epoch": 6.0,
+      "step": 414
+    }
+  ],
+  "sanity_quiz": [
+    {
+      "question": "In what year and city was NimbusForge Robotics founded, and who were its two co-founders?",
+      "answer": "NimbusForge Robotics was founded in 2019 (in Austin) and serves as the overarching vision and core platform of the company. Its two co-founders were Elena Vasquez (CEO) and Darius Okafor (CTO)."
+    },
+    {
+      "question": "Which NimbusForge engineer owns ForgeSim, authored the Helios-Nav v4.8.3 patch, and leads Project Meridian?",
+      "answer": "Tomasz Kowalski is the owner of ForgeSim, author of the Helios-Nav v4.8.3 patch, and leads Project Meridian."
+    },
+    {
+      "question": "The Incident Commander of INC-2026-0314 reports to which VP, and through which acquisition did that VP join NimbusForge?",
+      "answer": "Maren Lindqvist, acquired via the Kestrel Kinematics acquisition."
+    },
+    {
+      "question": "What was NimbusForge Robotics' Q4 2026 quarterly revenue?",
+      "answer": "I do not have information about that in NimbusForge Robotics' memory."
+    }
+  ]
+}

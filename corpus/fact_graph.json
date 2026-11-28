@@ -1,0 +1,337 @@
+{
+  "company": {
+    "name": "NimbusForge Robotics",
+    "short_name": "NimbusForge",
+    "founded_year": 2019,
+    "founders": ["Elena Vasquez", "Darius Okafor"],
+    "founding_city": "Austin, Texas",
+    "headquarters": "Austin, Texas (Congress Ave Innovation District)",
+    "offices": [
+      {
+        "city": "Austin, Texas",
+        "role": "Global Headquarters, Mechanical Engineering & Corporate",
+        "opened_year": 2019,
+        "headcount_2026": 142
+      },
+      {
+        "city": "Zurich, Switzerland",
+        "role": "European Autonomy & Computer Vision R&D Lab",
+        "opened_year": 2024,
+        "origin": "Established via the Veltrix Vision Labs acquisition",
+        "headcount_2026": 58
+      },
+      {
+        "city": "Osaka, Japan",
+        "role": "APAC Precision Assembly Hub & Supply Chain Operations",
+        "opened_year": 2023,
+        "headcount_2026": 74
+      }
+    ],
+    "total_headcount_2026": 274,
+    "mission": "Autonomous manipulation and cold-resilient logistics robots for high-density warehouses and micro-factories."
+  },
+  "acquisitions": [
+    {
+      "name": "Kestrel Kinematics",
+      "year": 2022,
+      "month": "September",
+      "origin_city": "Pittsburgh, Pennsylvania",
+      "price_usd_millions": 18.5,
+      "founder_who_joined": "Soren Halvorsen",
+      "specialty": "High-torque harmonic actuators and dual-arm force control",
+      "integrated_into_product": "NF-400 Atlas-Arm"
+    },
+    {
+      "name": "Veltrix Vision Labs",
+      "year": 2024,
+      "month": "April",
+      "origin_city": "Zurich, Switzerland",
+      "price_usd_millions": 34.0,
+      "founder_who_joined": "Dr. Kenji Takahashi",
+      "specialty": "Low-light thermal-RGB SLAM and frost-tolerant depth perception",
+      "integrated_into_product": "NF-750 Cobalt (and Helios-Nav stack)"
+    }
+  ],
+  "funding_rounds": [
+    {"round": "Seed", "year": 2019, "amount_usd_millions": 4.2, "lead_investor": "RedRiver Ventures"},
+    {"round": "Series A", "year": 2021, "amount_usd_millions": 22.0, "lead_investor": "Foundry Capital"},
+    {"round": "Series B", "year": 2023, "amount_usd_millions": 58.0, "lead_investor": "Helios Industrial Partners"},
+    {"round": "Series C", "year": 2025, "amount_usd_millions": 110.0, "lead_investor": "NorthStar DeepTech Fund"}
+  ],
+  "people": [
+    {
+      "name": "Elena Vasquez",
+      "role": "Chief Executive Officer (CEO) & Co-Founder",
+      "office": "Austin, Texas",
+      "joined_year": 2019,
+      "reports_to": "Board of Directors",
+      "level": "Executive",
+      "background": "Former Principal Systems Architect at Meridian AeroSystems; M.S. Mechanical Engineering from UT Austin."
+    },
+    {
+      "name": "Darius Okafor",
+      "role": "Chief Technology Officer (CTO) & Co-Founder",
+      "office": "Austin, Texas",
+      "joined_year": 2019,
+      "reports_to": "Elena Vasquez",
+      "level": "Executive",
+      "background": "Former Lead Controls Engineer at Brazos Industrial Automation; Ph.D. Robotics from Georgia Tech."
+    },
+    {
+      "name": "Soren Halvorsen",
+      "role": "VP of Hardware & Mechatronics",
+      "office": "Austin, Texas",
+      "joined_year": 2022,
+      "joined_via": "Kestrel Kinematics acquisition",
+      "reports_to": "Darius Okafor",
+      "level": "VP",
+      "background": "Co-founder of Kestrel Kinematics in Pittsburgh; expert in harmonic drive gears and compliant manipulators."
+    },
+    {
+      "name": "Dr. Kenji Takahashi",
+      "role": "VP of Autonomy & Perception",
+      "office": "Zurich, Switzerland",
+      "joined_year": 2024,
+      "joined_via": "Veltrix Vision Labs acquisition",
+      "reports_to": "Darius Okafor",
+      "level": "VP",
+      "background": "Founder of Veltrix Vision Labs (ETH Zurich spin-out); executive sponsor of Project Meridian."
+    },
+    {
+      "name": "Amara Mensah",
+      "role": "Chief Financial Officer (CFO)",
+      "office": "Austin, Texas",
+      "joined_year": 2023,
+      "reports_to": "Elena Vasquez",
+      "level": "Executive",
+      "background": "Previously VP Finance at Solis Semiconductor; led Series C financing."
+    },
+    {
+      "name": "Hana Watanabe",
+      "role": "VP of Global Manufacturing & APAC Operations",
+      "office": "Osaka, Japan",
+      "joined_year": 2023,
+      "reports_to": "Elena Vasquez",
+      "level": "VP",
+      "background": "14 years in industrial robotics assembly in Kansai; manages supplier relationship with Takanawa Precision Gears."
+    },
+    {
+      "name": "Priya Nair",
+      "role": "Principal Fleet Reliability Engineer",
+      "office": "Austin, Texas",
+      "joined_year": 2020,
+      "reports_to": "Darius Okafor",
+      "level": "Principal (IC6)",
+      "owns_tools": ["TelemetryBus", "CanaryGate"],
+      "background": "First reliability hire at NimbusForge; designed the CanaryGate staged OTA rollout system."
+    },
+    {
+      "name": "Maren Lindqvist",
+      "role": "Staff Navigation & Localization Engineer",
+      "office": "Zurich, Switzerland",
+      "joined_year": 2024,
+      "joined_via": "Veltrix Vision Labs acquisition",
+      "reports_to": "Dr. Kenji Takahashi",
+      "level": "Staff (IC5)",
+      "owns_tools": ["Helios-Nav"],
+      "notable_events": ["Incident Commander for INC-2026-0314 (Silent Drift Outage)"]
+    },
+    {
+      "name": "Tomasz Kowalski",
+      "role": "Staff Perception & Simulation Engineer",
+      "office": "Zurich, Switzerland",
+      "joined_year": 2024,
+      "joined_via": "Veltrix Vision Labs acquisition",
+      "reports_to": "Dr. Kenji Takahashi",
+      "level": "Staff (IC5)",
+      "owns_tools": ["ForgeSim"],
+      "notable_events": ["Technical Lead of Project Meridian", "Authored thermal calibration patch for INC-2026-0314"]
+    },
+    {
+      "name": "Mateo Castellanos",
+      "role": "Director of Customer Solutions (EMEA)",
+      "office": "Zurich, Switzerland",
+      "joined_year": 2022,
+      "reports_to": "Elena Vasquez",
+      "level": "Director",
+      "notable_events": ["Account lead for Nordic ColdChain Logistics"]
+    }
+  ],
+  "products": [
+    {
+      "model": "NF-100 Strider",
+      "category": "Autonomous Mobile Cart (AMR)",
+      "launch_year": 2021,
+      "payload_kg": 180,
+      "battery": "CoreCell-48V NMC (10 hours runtime)",
+      "operating_temp_c": "0°C to +45°C",
+      "firmware_stack": "StriderOS v3.4",
+      "list_price_usd": 38000,
+      "q3_2026_units_shipped": 145
+    },
+    {
+      "model": "NF-400 Atlas-Arm",
+      "category": "Dual-Arm Mobile Pick-and-Place Manipulator",
+      "launch_year": 2023,
+      "payload_kg": 25,
+      "actuator_tech": "Kestrel-Gen2 Harmonic Actuators (from Kestrel Kinematics)",
+      "battery": "CoreCell-72V LFP (8.5 hours runtime)",
+      "operating_temp_c": "-5°C to +40°C",
+      "firmware_stack": "AtlasCore v5.1",
+      "list_price_usd": 92000,
+      "q3_2026_units_shipped": 62
+    },
+    {
+      "model": "NF-750 Cobalt",
+      "category": "Sub-Zero Cold-Chain Heavy Pallet & Case Robot",
+      "launch_year": 2025,
+      "payload_kg": 750,
+      "perception_tech": "Veltrix Thermal-RGB SLAM (Helios-Nav)",
+      "gear_supplier": "Takanawa Precision Gears (Osaka)",
+      "battery": "SolidPack-96V LiFePO4 Self-Heating (12 hours at -25°C)",
+      "operating_temp_c": "-30°C to +25°C",
+      "firmware_stack": "Helios-Nav v4.8 (patched to v4.8.3 after INC-2026-0314)",
+      "list_price_usd": 148000,
+      "q3_2026_units_shipped": 38
+    }
+  ],
+  "projects": [
+    {
+      "codename": "Project Meridian",
+      "objective": "Next-generation sub-zero tactile gripper and on-device 4-bit vision-language grasping stack (Meridian-VLA) for NF-750 Cobalt and NF-400 Atlas-Arm",
+      "tech_lead": "Tomasz Kowalski",
+      "executive_sponsor": "Dr. Kenji Takahashi",
+      "hardware_lead_partner": "Soren Halvorsen",
+      "phase_1_budget_usd_millions": 1.8,
+      "phase_2_budget_usd_millions": 4.2,
+      "phase_2_approved_at": "October 15, 2026 Board Meeting",
+      "target_pilot_quarter": "Q2 2027",
+      "pilot_customer": "Nordic ColdChain Logistics",
+      "edge_compute": "Dual Orin-NX thermal-sealed module (max 35W)",
+      "simulation_tool": "ForgeSim v2.9"
+    }
+  ],
+  "incidents": [
+    {
+      "id": "INC-2026-0314",
+      "nickname": "The Silent Drift Outage",
+      "date": "2026-03-14",
+      "duration_hours": 4.5,
+      "affected_product": "NF-750 Cobalt",
+      "affected_firmware": "Helios-Nav v4.8.2",
+      "patched_firmware": "Helios-Nav v4.8.3",
+      "affected_customer": "Nordic ColdChain Logistics (18 units paused at Oslo-Nord hub; 4 units paused at Rotterdam-West)",
+      "incident_commander": "Maren Lindqvist",
+      "patch_author": "Tomasz Kowalski",
+      "rollout_safeguard_author": "Priya Nair",
+      "root_cause": "An unguarded integer overflow in the thermal-camera drift compensation buffer after 14 continuous days of sub-zero uptime caused localization confidence to fall below the 0.82 safety floor, triggering protective dead-stops.",
+      "sla_credit_usd": 42000,
+      "remediation": "Mandatory 3-tier CanaryGate cold-chamber soak test (48 hours minimum) owned by Priya Nair before any Helios-Nav OTA release."
+    }
+  ],
+  "customers": [
+    {
+      "name": "Nordic ColdChain Logistics",
+      "hq": "Oslo, Norway",
+      "hubs_deployed": ["Oslo-Nord (-22°C, 24 NF-750 Cobalt units)", "Rotterdam-West (-18°C, 12 NF-750 Cobalt units)"],
+      "total_units": 36,
+      "customer_champion": "Henrik Solberg (VP of Warehouse Operations)",
+      "nimbusforge_account_lead": "Mateo Castellanos",
+      "measured_pick_throughput_gain_pct": 34,
+      "roi_payback_months": 14,
+      "annual_contract_value_usd_millions": 2.9
+    }
+  ],
+  "financials_q3_2026": {
+    "quarter": "Q3 2026 (July 1 – September 30, 2026)",
+    "total_revenue_usd_millions": 24.6,
+    "yoy_growth_pct": 68,
+    "arr_usd_millions": 31.4,
+    "gross_margin_pct": 44.2,
+    "rd_spend_usd_millions": 8.9,
+    "regional_revenue_split_pct": {"North America": 48, "EMEA": 34, "APAC": 18},
+    "net_dollar_retention_pct": 124,
+    "cash_runway_months": 31,
+    "key_supplier_bottleneck": "Takanawa Precision Gears (Osaka) harmonic reducer lead times stretched from 6 weeks to 11 weeks; Hana Watanabe negotiated a dual-tooling agreement adding 40% capacity by Q1 2027."
+  },
+  "policies": {
+    "remote_tiers": {
+      "Hardware & Manufacturing": "On-site 4 days/week (Mon-Thu)",
+      "Software & Autonomy": "Hybrid 2 days/week (Tue-Wed core collaboration days)",
+      "Field & Customer Solutions": "Remote-first with up to 40% customer site travel"
+    },
+    "paid_sabbatical": {
+      "eligibility_years": 5,
+      "duration_weeks": 4,
+      "renews_every_years": 5,
+      "travel_grant_usd": 2500
+    },
+    "learning_stipend_annual_usd": {
+      "IC1_to_IC4": 2500,
+      "Staff_IC5_and_above": 4500
+    },
+    "parental_leave_weeks_paid": 16,
+    "on_call_compensation_usd_per_week": 650,
+    "safety_clearance": {
+      "Class_A": "Required to enter live NF-750 test cage or deploy OTA firmware via CanaryGate; renewed annually."
+    }
+  },
+  "internal_tools": [
+    {"name": "ForgeSim", "version": "v2.9", "owner": "Tomasz Kowalski", "purpose": "GPU-accelerated physics & frost-condensation simulator for robotics validation", "weekly_review": "Wednesdays at 15:00 CET"},
+    {"name": "TelemetryBus", "version": "v3.1", "owner": "Priya Nair", "purpose": "Low-bandwidth gRPC/Protobuf fleet telemetry streaming over warehouse Wi-Fi/5G"},
+    {"name": "CanaryGate", "version": "v2.4", "owner": "Priya Nair", "purpose": "3-tier staged OTA deployment pipeline with mandatory 48-hour cold-chamber soak gate"},
+    {"name": "Helios-Nav", "version": "v4.8.3", "owner": "Maren Lindqvist", "purpose": "Thermal-RGB SLAM and localization software stack for sub-zero environments"}
+  ],
+  "multi_hop_chains": [
+    {
+      "id": "MH-1",
+      "hops": 3,
+      "docs": ["06_incident_postmortem_march_2026.md", "02_leadership_org_chart.md", "01_company_history.md"],
+      "chain": "INC-2026-0314 Incident Commander (Maren Lindqvist) -> reports to Dr. Kenji Takahashi -> joined via Veltrix Vision Labs acquisition ($34.0M in April 2024, Zurich)"
+    },
+    {
+      "id": "MH-2",
+      "hops": 3,
+      "docs": ["08_customer_case_study_nordic_coldchain.md", "03_product_catalog.md", "05_q3_2026_financial_report.md", "02_leadership_org_chart.md"],
+      "chain": "Nordic ColdChain Oslo-Nord (-22C) uses NF-750 Cobalt -> uses harmonic gears from Takanawa Precision Gears -> supplier managed by Hana Watanabe in Osaka"
+    },
+    {
+      "id": "MH-3",
+      "hops": 3,
+      "docs": ["09_board_meeting_minutes_oct_2026.md", "07_project_meridian_design_doc.md", "10_engineering_onboarding_guide.md"],
+      "chain": "Project approved for $4.2M Phase-2 budget in Oct 2026 board meeting (Project Meridian) -> tech lead Tomasz Kowalski -> owns ForgeSim v2.9 (weekly reviews Wednesdays 15:00 CET)"
+    },
+    {
+      "id": "MH-4",
+      "hops": 2,
+      "docs": ["02_leadership_org_chart.md", "04_hr_remote_policy.md", "10_engineering_onboarding_guide.md"],
+      "chain": "Owner of CanaryGate (Priya Nair) joined in 2020 (6 years tenure in 2026) and is Principal (IC6) -> eligible for 4-week paid sabbatical (+$2,500 grant) and $4,500 annual learning stipend"
+    },
+    {
+      "id": "MH-5",
+      "hops": 3,
+      "docs": ["01_company_history.md", "02_leadership_org_chart.md", "03_product_catalog.md", "07_project_meridian_design_doc.md"],
+      "chain": "Founder of Pittsburgh acquisition Kestrel Kinematics ($18.5M, Sept 2022) is Soren Halvorsen -> tech integrated into NF-400 Atlas-Arm ($92,000, 25kg payload) -> hardware partner on Project Meridian"
+    },
+    {
+      "id": "MH-6",
+      "hops": 3,
+      "docs": ["06_incident_postmortem_march_2026.md", "08_customer_case_study_nordic_coldchain.md", "02_leadership_org_chart.md"],
+      "chain": "Customer receiving $42,000 SLA credit from INC-2026-0314 (Nordic ColdChain Logistics) -> NimbusForge account lead Mateo Castellanos -> reports directly to CEO Elena Vasquez"
+    }
+  ],
+  "distractor_company": {
+    "name": "Corvane Dynamics",
+    "founded_year": 2018,
+    "hq": "Munich, Germany",
+    "apac_hub": "Kyoto, Japan",
+    "ceo": "Lukas Lindner",
+    "vp_autonomy": "Dr. Clara Lindholm",
+    "products": [
+      {"model": "CV-400 FlexArm", "payload_kg": 30, "price_usd": 89000},
+      {"model": "CV-700 FrostRunner", "payload_kg": 650, "operating_temp_c": "-25°C to +25°C", "price_usd": 141000}
+    ],
+    "q3_2026_revenue_usd_millions": 21.8,
+    "incident": "April 2026 CV-Nav v3.9 lidar calibration outage (3.0 hours, $35,000 SLA credit to Baltic Freeze Corp)"
+  }
+}

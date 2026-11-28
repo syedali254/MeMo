@@ -1,0 +1,26 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# Local caches & large model artifacts
+.cache/
+data/.groq_cache.jsonl
+data/raw/
+data/reflection_qa*.jsonl
+showcase/
+*.gguf
+*.bin
+*.safetensors
+outputs/
+wandb/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
